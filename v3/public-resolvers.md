@@ -6858,6 +6858,15 @@ sdns://AgAAAAAAAAAAFFsyYTAyOjZiODo6ZmVlZDpiYWRdIB-hf85sMO1vDexLBqz0GmyMT_AyAidbK
 sdns://AgAAAAAAAAAAGFsyYTAyOjZiODowOjE6OmZlZWQ6YmFkXSAfoX_ObDDtbw3sSwas9BpsjE_wMgInWystIWh0TbH3mAk3Ny44OC44LjIKL2Rucy1xdWVyeQ
 
 
+## keke-doh
+
+Keke OpenNIC DoH2/DoH3 non-logging, non-filtering, DNSSEC-validating resolver in Germany (https://doh.kekew.info/dns-query), run by non-German with heart in the North.
+
+sdns://AgcAAAAAAAAADTIxNy45MS4xNzkuNzIgH6F_zmww7W8N7EsGrPQabIxP8DICJ1srLSFodE2x95gOZG9oLmtla2V3LmluZm8KL2Rucy1xdWVyeQ
+sdns://AgcAAAAAAAAADjgwLjE1My4xNDYuMTA1IB-hf85sMO1vDexLBqz0GmyMT_AyAidbKy0haHRNsfeYDmRvaC5rZWtldy5pbmZvCi9kbnMtcXVlcnk
+sdns://AgcAAAAAAAAADjgwLjE1Mi4yMDMuMTM0IB-hf85sMO1vDexLBqz0GmyMT_AyAidbKy0haHRNsfeYDmRvaC5rZWtldy5pbmZvCi9kbnMtcXVlcnk
+
+
 ## yunzheng
 
 YunZheng LAB public resolver.
@@ -6866,15 +6875,6 @@ Service with DNSSEC validation and no filtering. No per-query logs are kept. Ser
 Operated by YunZheng LAB (AS204921), a non-profit educational and research laboratory. Service page: https://orbit.yunzheng.space/public-resolver/ Privacy policy: https://orbit.yunzheng.space/public-resolver/privacy/
 
 sdns://AgcAAAAAAAAADTE3Ny4xNzcuODMuODOgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4SZG5zLnl1bnpoZW5nLnNwYWNlCi9kbnMtcXVlcnk
-
-
-## keke-doh
-
-Keke OpenNIC DoH2/DoH3 non-logging, non-filtering, DNSSEC-validating resolver in Germany (https://doh.kekew.info/dns-query), run by non-German with heart in the North.
-
-sdns://AgcAAAAAAAAADTIxNy45MS4xNzkuNzIgH6F_zmww7W8N7EsGrPQabIxP8DICJ1srLSFodE2x95gOZG9oLmtla2V3LmluZm8KL2Rucy1xdWVyeQ
-sdns://AgcAAAAAAAAADjgwLjE1My4xNDYuMTA1IB-hf85sMO1vDexLBqz0GmyMT_AyAidbKy0haHRNsfeYDmRvaC5rZWtldy5pbmZvCi9kbnMtcXVlcnk
-sdns://AgcAAAAAAAAADjgwLjE1Mi4yMDMuMTM0IB-hf85sMO1vDexLBqz0GmyMT_AyAidbKy0haHRNsfeYDmRvaC5rZWtldy5pbmZvCi9kbnMtcXVlcnk
 
 
 ## yunzheng-dns64
